@@ -1,0 +1,5 @@
+.build/
+build/
+.swiftpm/
+ImmerseAuto_Soundboard/
+.DS_Store
